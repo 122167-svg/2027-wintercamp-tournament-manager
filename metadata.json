@@ -1,0 +1,6 @@
+{
+  "name": "巣鴨学園 将棋部内大会 運営アプリ",
+  "description": "ダブルエリミネーション方式・オフライン対応の将棋部内大会運営ダッシュボード。進行管理、ブラケット表示、完全順位付け、モニター投影モードを搭載。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
